@@ -1,0 +1,61 @@
+/* フォームチェックボックスのカスタマイズ */
+.form-check-input {
+  width: 1.5rem;
+  height: 1.5rem;
+  cursor: pointer;
+  border: 2px solid #dee2e6;
+  transition: all 0.2s ease;
+}
+
+.form-check-input:checked {
+  background-color: #198754;
+  border-color: #198754;
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.25rem rgba(25, 135, 84, 0.25);
+}
+
+/* カードアニメーション */
+.todo-list .card {
+  transition: all 0.2s ease;
+  animation: fadeIn 0.3s ease;
+}
+
+.todo-list .card:hover {
+  transform: translateX(5px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ボタンのホバーエフェクト */
+.btn-group .btn {
+  transition: all 0.2s ease;
+}
+
+.btn-group .btn:hover {
+  transform: scale(1.1);
+}
+
+/* 編集モードのスタイル */
+.input-group .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.25rem rgba(13, 110, 253, 0.25);
+}
+
+/* ラベルのスタイル */
+label {
+  font-size: 1.1rem;
+  user-select: none;
+  transition: color 0.2s ease;
+}
